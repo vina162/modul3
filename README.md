@@ -1,6 +1,4 @@
-Berikut versi **README.md** modern dan informatif untuk hasil project `lib/main.dart` kamu (siap langsung di-copy ke GitHub) 👇
 
-````{"variant":"standard","title":"README.md Hasil Project Flutter (Weather App)","id":"53821"}
 # ☀️ Flutter Project - Weather App UI
 
 A simple and elegant Flutter app that displays current weather information.  
