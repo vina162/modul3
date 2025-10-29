@@ -1,16 +1,34 @@
-# flutter_praktikum_3
+Berikut versi **README.md** modern dan informatif untuk hasil project `lib/main.dart` kamu (siap langsung di-copy ke GitHub) 👇
 
-A new Flutter project.
+````{"variant":"standard","title":"README.md Hasil Project Flutter (Weather App)","id":"53821"}
+# ☀️ Flutter Project - Weather App UI
 
-## Getting Started
+A simple and elegant Flutter app that displays current weather information.  
+This project demonstrates basic Flutter layouting using *Column* and *Row* widgets to create a clean and modern weather interface.
 
-This project is a starting point for a Flutter application.
+## 🧩 Preview
+The app shows:
+- A soft *AppBar* titled *“Cuaca Hari Ini”*.
+- The city name (*Malang*) and its main temperature (*25°*) displayed prominently.
+- A row of weather forecasts for *Minggu*, *Senin*, and *Selasa*, each with an icon and temperature.
 
-A few resources to get you started if this is your first Flutter project:
+## 💡 Result
+When you run the app, you’ll see a weather display like this:
+```
+-------------------------------
+|       Cuaca Hari Ini        |
+|                             |
+|          Malang             |
+|             25°             |
+|                             |
+|  ☀️ 20°C   🌨️ 23°C   ☁️ 22°C |
+-------------------------------
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Used
+- *Flutter SDK*
+- *Dart Language*
+- *Material Design Widgets*
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+✨ *A clean and simple weather interface built to practice Flutter UI layout concepts!*
+````
